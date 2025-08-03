@@ -1,0 +1,62 @@
+# Ignore build output
+target/
+dist/
+build/
+out/
+
+# Node.js dependencies
+node_modules/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.log
+
+# Environment files
+.env
+.env.*
+
+# OS / Editor / IDE files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.idea/
+.vscode/
+*.iml
+
+# Test reports / automation artifacts
+test-output/
+cypress/videos/
+cypress/screenshots/
+allure-results/
+allure-report/
+reports/
+coverage/
+*.lcov
+
+# Temporary files
+tmp/
+temp/
+
+# Lock files (optional, based on team preference)
+# package-lock.json
+# yarn.lock
+# pnpm-lock.yaml
+
+# Selenium / Playwright / Puppeteer cache
+.playwright/
+.puppeteer/
+
+# JetBrains Rider / IntelliJ / WebStorm logs and caches
+*.log
+.idea/
+*.iws
+*.ipr
+
+# Misc
+*.tgz
+*.bak
+*.tmp
